@@ -1,0 +1,2306 @@
+[
+  {
+    "episode": 1,
+    "timesteps": 592,
+    "score": -107.124,
+    "length": 74,
+    "outcome": "crashed",
+    "timestamp": 1796485734.191725
+  },
+  {
+    "episode": 16,
+    "timesteps": 1056,
+    "score": -56.77,
+    "length": 132,
+    "outcome": "stabilizing",
+    "timestamp": 1796485734.4297178
+  },
+  {
+    "episode": 31,
+    "timesteps": 1816,
+    "score": -449.68,
+    "length": 135,
+    "outcome": "crashed",
+    "timestamp": 1796485734.818328
+  },
+  {
+    "episode": 45,
+    "timesteps": 2328,
+    "score": -123.63,
+    "length": 119,
+    "outcome": "crashed",
+    "timestamp": 1796485735.0604858
+  },
+  {
+    "episode": 60,
+    "timesteps": 2840,
+    "score": -328.5,
+    "length": 125,
+    "outcome": "crashed",
+    "timestamp": 1796485735.3201027
+  },
+  {
+    "episode": 75,
+    "timesteps": 3560,
+    "score": -565.73,
+    "length": 107,
+    "outcome": "crashed",
+    "timestamp": 1796485735.6395838
+  },
+  {
+    "episode": 90,
+    "timesteps": 4040,
+    "score": -401.56,
+    "length": 110,
+    "outcome": "crashed",
+    "timestamp": 1796485735.8452747
+  },
+  {
+    "episode": 105,
+    "timesteps": 4664,
+    "score": -342.25,
+    "length": 108,
+    "outcome": "crashed",
+    "timestamp": 1796485736.1088293
+  },
+  {
+    "episode": 120,
+    "timesteps": 5240,
+    "score": -494.49,
+    "length": 93,
+    "outcome": "crashed",
+    "timestamp": 1796485736.3699625
+  },
+  {
+    "episode": 134,
+    "timesteps": 5968,
+    "score": -73.4,
+    "length": 88,
+    "outcome": "stabilizing",
+    "timestamp": 1796485736.6734056
+  },
+  {
+    "episode": 149,
+    "timesteps": 6528,
+    "score": -278.74,
+    "length": 126,
+    "outcome": "crashed",
+    "timestamp": 1796485736.9526575
+  },
+  {
+    "episode": 164,
+    "timesteps": 7072,
+    "score": -157.76,
+    "length": 105,
+    "outcome": "crashed",
+    "timestamp": 1796485737.181202
+  },
+  {
+    "episode": 179,
+    "timesteps": 7784,
+    "score": -448.04,
+    "length": 125,
+    "outcome": "crashed",
+    "timestamp": 1796485737.4760852
+  },
+  {
+    "episode": 194,
+    "timesteps": 8248,
+    "score": -538.15,
+    "length": 93,
+    "outcome": "crashed",
+    "timestamp": 1796485745.5456965
+  },
+  {
+    "episode": 209,
+    "timesteps": 8816,
+    "score": -62.28,
+    "length": 89,
+    "outcome": "stabilizing",
+    "timestamp": 1796485745.8785121
+  },
+  {
+    "episode": 223,
+    "timesteps": 9496,
+    "score": -165.1,
+    "length": 156,
+    "outcome": "crashed",
+    "timestamp": 1796485746.23213
+  },
+  {
+    "episode": 238,
+    "timesteps": 10056,
+    "score": -158.02,
+    "length": 75,
+    "outcome": "crashed",
+    "timestamp": 1796485746.502801
+  },
+  {
+    "episode": 253,
+    "timesteps": 10600,
+    "score": -22.88,
+    "length": 93,
+    "outcome": "stabilizing",
+    "timestamp": 1796485746.7594593
+  },
+  {
+    "episode": 268,
+    "timesteps": 11240,
+    "score": -228.0,
+    "length": 120,
+    "outcome": "crashed",
+    "timestamp": 1796485747.0440884
+  },
+  {
+    "episode": 283,
+    "timesteps": 11768,
+    "score": -86.86,
+    "length": 59,
+    "outcome": "crashed",
+    "timestamp": 1796485747.284691
+  },
+  {
+    "episode": 297,
+    "timesteps": 12288,
+    "score": -239.18,
+    "length": 100,
+    "outcome": "crashed",
+    "timestamp": 1796485747.5136995
+  },
+  {
+    "episode": 312,
+    "timesteps": 12888,
+    "score": -113.53,
+    "length": 74,
+    "outcome": "crashed",
+    "timestamp": 1796485747.7504141
+  },
+  {
+    "episode": 327,
+    "timesteps": 13312,
+    "score": -238.83,
+    "length": 130,
+    "outcome": "crashed",
+    "timestamp": 1796485747.9316893
+  },
+  {
+    "episode": 342,
+    "timesteps": 14128,
+    "score": -403.0,
+    "length": 102,
+    "outcome": "crashed",
+    "timestamp": 1796485748.2768128
+  },
+  {
+    "episode": 357,
+    "timesteps": 14744,
+    "score": -336.85,
+    "length": 92,
+    "outcome": "crashed",
+    "timestamp": 1796485748.5274658
+  },
+  {
+    "episode": 372,
+    "timesteps": 15168,
+    "score": -83.14,
+    "length": 130,
+    "outcome": "crashed",
+    "timestamp": 1796485748.731159
+  },
+  {
+    "episode": 386,
+    "timesteps": 15752,
+    "score": -462.91,
+    "length": 94,
+    "outcome": "crashed",
+    "timestamp": 1796485748.9874191
+  },
+  {
+    "episode": 401,
+    "timesteps": 16344,
+    "score": -419.99,
+    "length": 108,
+    "outcome": "crashed",
+    "timestamp": 1796485749.2488444
+  },
+  {
+    "episode": 416,
+    "timesteps": 16856,
+    "score": -125.86,
+    "length": 86,
+    "outcome": "crashed",
+    "timestamp": 1796485754.146053
+  },
+  {
+    "episode": 431,
+    "timesteps": 17464,
+    "score": -189.58,
+    "length": 122,
+    "outcome": "crashed",
+    "timestamp": 1796485754.2862725
+  },
+  {
+    "episode": 446,
+    "timesteps": 18232,
+    "score": -153.83,
+    "length": 96,
+    "outcome": "crashed",
+    "timestamp": 1796485754.46044
+  },
+  {
+    "episode": 460,
+    "timesteps": 18888,
+    "score": -51.35,
+    "length": 62,
+    "outcome": "stabilizing",
+    "timestamp": 1796485754.6062105
+  },
+  {
+    "episode": 475,
+    "timesteps": 19424,
+    "score": -79.93,
+    "length": 149,
+    "outcome": "stabilizing",
+    "timestamp": 1796485754.7303126
+  },
+  {
+    "episode": 490,
+    "timesteps": 19984,
+    "score": -233.39,
+    "length": 87,
+    "outcome": "crashed",
+    "timestamp": 1796485754.858448
+  },
+  {
+    "episode": 505,
+    "timesteps": 20608,
+    "score": -178.99,
+    "length": 117,
+    "outcome": "crashed",
+    "timestamp": 1796485755.0274532
+  },
+  {
+    "episode": 520,
+    "timesteps": 21064,
+    "score": -30.02,
+    "length": 135,
+    "outcome": "stabilizing",
+    "timestamp": 1796485755.1269965
+  },
+  {
+    "episode": 535,
+    "timesteps": 21624,
+    "score": -132.09,
+    "length": 84,
+    "outcome": "crashed",
+    "timestamp": 1796485755.248229
+  },
+  {
+    "episode": 549,
+    "timesteps": 22264,
+    "score": -99.31,
+    "length": 81,
+    "outcome": "crashed",
+    "timestamp": 1796485755.4119704
+  },
+  {
+    "episode": 564,
+    "timesteps": 22696,
+    "score": -105.05,
+    "length": 64,
+    "outcome": "crashed",
+    "timestamp": 1796485755.535855
+  },
+  {
+    "episode": 579,
+    "timesteps": 23480,
+    "score": -70.45,
+    "length": 127,
+    "outcome": "stabilizing",
+    "timestamp": 1796485755.7861168
+  },
+  {
+    "episode": 594,
+    "timesteps": 24224,
+    "score": -180.91,
+    "length": 146,
+    "outcome": "crashed",
+    "timestamp": 1796485756.0016205
+  },
+  {
+    "episode": 609,
+    "timesteps": 24696,
+    "score": -271.45,
+    "length": 114,
+    "outcome": "crashed",
+    "timestamp": 1796485761.2879121
+  },
+  {
+    "episode": 624,
+    "timesteps": 25344,
+    "score": -221.01,
+    "length": 103,
+    "outcome": "crashed",
+    "timestamp": 1796485761.476699
+  },
+  {
+    "episode": 638,
+    "timesteps": 25840,
+    "score": -206.4,
+    "length": 87,
+    "outcome": "crashed",
+    "timestamp": 1796485761.629699
+  },
+  {
+    "episode": 653,
+    "timesteps": 26480,
+    "score": -166.57,
+    "length": 123,
+    "outcome": "crashed",
+    "timestamp": 1796485761.8191411
+  },
+  {
+    "episode": 668,
+    "timesteps": 26912,
+    "score": -144.84,
+    "length": 162,
+    "outcome": "crashed",
+    "timestamp": 1796485761.9709249
+  },
+  {
+    "episode": 683,
+    "timesteps": 27632,
+    "score": -135.32,
+    "length": 91,
+    "outcome": "crashed",
+    "timestamp": 1796485762.2170098
+  },
+  {
+    "episode": 698,
+    "timesteps": 28216,
+    "score": -107.87,
+    "length": 74,
+    "outcome": "crashed",
+    "timestamp": 1796485762.4169204
+  },
+  {
+    "episode": 712,
+    "timesteps": 28872,
+    "score": -112.13,
+    "length": 112,
+    "outcome": "crashed",
+    "timestamp": 1796485762.623526
+  },
+  {
+    "episode": 727,
+    "timesteps": 29472,
+    "score": -85.36,
+    "length": 67,
+    "outcome": "crashed",
+    "timestamp": 1796485762.7986126
+  },
+  {
+    "episode": 742,
+    "timesteps": 30096,
+    "score": -99.12,
+    "length": 68,
+    "outcome": "crashed",
+    "timestamp": 1796485762.9932733
+  },
+  {
+    "episode": 757,
+    "timesteps": 30672,
+    "score": -75.72,
+    "length": 78,
+    "outcome": "stabilizing",
+    "timestamp": 1796485763.1680841
+  },
+  {
+    "episode": 772,
+    "timesteps": 31008,
+    "score": -193.62,
+    "length": 93,
+    "outcome": "crashed",
+    "timestamp": 1796485763.2672248
+  },
+  {
+    "episode": 787,
+    "timesteps": 31648,
+    "score": -148.25,
+    "length": 111,
+    "outcome": "crashed",
+    "timestamp": 1796485763.4515605
+  },
+  {
+    "episode": 801,
+    "timesteps": 32256,
+    "score": -93.92,
+    "length": 83,
+    "outcome": "crashed",
+    "timestamp": 1796485763.6282887
+  },
+  {
+    "episode": 816,
+    "timesteps": 32792,
+    "score": -91.77,
+    "length": 67,
+    "outcome": "crashed",
+    "timestamp": 1796485768.3598819
+  },
+  {
+    "episode": 831,
+    "timesteps": 33304,
+    "score": -116.04,
+    "length": 102,
+    "outcome": "crashed",
+    "timestamp": 1796485768.5659873
+  },
+  {
+    "episode": 846,
+    "timesteps": 34024,
+    "score": -17.27,
+    "length": 90,
+    "outcome": "stabilizing",
+    "timestamp": 1796485768.8623762
+  },
+  {
+    "episode": 861,
+    "timesteps": 34616,
+    "score": -233.9,
+    "length": 128,
+    "outcome": "crashed",
+    "timestamp": 1796485769.1260884
+  },
+  {
+    "episode": 876,
+    "timesteps": 35352,
+    "score": -235.94,
+    "length": 104,
+    "outcome": "crashed",
+    "timestamp": 1796485769.4323816
+  },
+  {
+    "episode": 890,
+    "timesteps": 35928,
+    "score": -108.01,
+    "length": 131,
+    "outcome": "crashed",
+    "timestamp": 1796485769.6924565
+  },
+  {
+    "episode": 905,
+    "timesteps": 36624,
+    "score": -229.26,
+    "length": 113,
+    "outcome": "crashed",
+    "timestamp": 1796485770.0033178
+  },
+  {
+    "episode": 920,
+    "timesteps": 37216,
+    "score": -45.52,
+    "length": 74,
+    "outcome": "stabilizing",
+    "timestamp": 1796485770.2453437
+  },
+  {
+    "episode": 935,
+    "timesteps": 37832,
+    "score": -89.49,
+    "length": 78,
+    "outcome": "crashed",
+    "timestamp": 1796485770.573756
+  },
+  {
+    "episode": 950,
+    "timesteps": 38560,
+    "score": -76.83,
+    "length": 81,
+    "outcome": "stabilizing",
+    "timestamp": 1796485770.8778908
+  },
+  {
+    "episode": 964,
+    "timesteps": 39192,
+    "score": -255.38,
+    "length": 113,
+    "outcome": "crashed",
+    "timestamp": 1796485771.1094859
+  },
+  {
+    "episode": 979,
+    "timesteps": 39704,
+    "score": -17.55,
+    "length": 97,
+    "outcome": "stabilizing",
+    "timestamp": 1796485771.3088043
+  },
+  {
+    "episode": 994,
+    "timesteps": 40544,
+    "score": -319.92,
+    "length": 135,
+    "outcome": "crashed",
+    "timestamp": 1796485771.6437724
+  },
+  {
+    "episode": 1009,
+    "timesteps": 40888,
+    "score": -114.44,
+    "length": 90,
+    "outcome": "crashed",
+    "timestamp": 1796485771.80251
+  },
+  {
+    "episode": 1024,
+    "timesteps": 41632,
+    "score": -89.76,
+    "length": 109,
+    "outcome": "crashed",
+    "timestamp": 1796485779.9684584
+  },
+  {
+    "episode": 1039,
+    "timesteps": 42336,
+    "score": -65.36,
+    "length": 75,
+    "outcome": "stabilizing",
+    "timestamp": 1796485780.2585125
+  },
+  {
+    "episode": 1053,
+    "timesteps": 42848,
+    "score": -67.53,
+    "length": 64,
+    "outcome": "stabilizing",
+    "timestamp": 1796485780.4740307
+  },
+  {
+    "episode": 1068,
+    "timesteps": 43472,
+    "score": -116.74,
+    "length": 78,
+    "outcome": "crashed",
+    "timestamp": 1796485780.7185838
+  },
+  {
+    "episode": 1083,
+    "timesteps": 44176,
+    "score": -294.36,
+    "length": 88,
+    "outcome": "crashed",
+    "timestamp": 1796485781.011039
+  },
+  {
+    "episode": 1098,
+    "timesteps": 44744,
+    "score": -100.32,
+    "length": 112,
+    "outcome": "crashed",
+    "timestamp": 1796485781.2763183
+  },
+  {
+    "episode": 1113,
+    "timesteps": 45328,
+    "score": -84.19,
+    "length": 125,
+    "outcome": "crashed",
+    "timestamp": 1796485781.5269072
+  },
+  {
+    "episode": 1127,
+    "timesteps": 46016,
+    "score": -58.83,
+    "length": 122,
+    "outcome": "stabilizing",
+    "timestamp": 1796485781.8189783
+  },
+  {
+    "episode": 1142,
+    "timesteps": 46928,
+    "score": -247.17,
+    "length": 116,
+    "outcome": "crashed",
+    "timestamp": 1796485782.1995404
+  },
+  {
+    "episode": 1157,
+    "timesteps": 47200,
+    "score": -105.63,
+    "length": 93,
+    "outcome": "crashed",
+    "timestamp": 1796485782.3213134
+  },
+  {
+    "episode": 1172,
+    "timesteps": 48160,
+    "score": -217.81,
+    "length": 120,
+    "outcome": "crashed",
+    "timestamp": 1796485782.7176354
+  },
+  {
+    "episode": 1187,
+    "timesteps": 48872,
+    "score": -124.98,
+    "length": 144,
+    "outcome": "crashed",
+    "timestamp": 1796485783.0245283
+  },
+  {
+    "episode": 1202,
+    "timesteps": 49600,
+    "score": -177.19,
+    "length": 75,
+    "outcome": "crashed",
+    "timestamp": 1796485790.7465515
+  },
+  {
+    "episode": 1216,
+    "timesteps": 50104,
+    "score": -67.75,
+    "length": 134,
+    "outcome": "stabilizing",
+    "timestamp": 1796485791.0191557
+  },
+  {
+    "episode": 1231,
+    "timesteps": 50872,
+    "score": -76.8,
+    "length": 135,
+    "outcome": "stabilizing",
+    "timestamp": 1796485791.3977017
+  },
+  {
+    "episode": 1246,
+    "timesteps": 51472,
+    "score": -146.31,
+    "length": 115,
+    "outcome": "crashed",
+    "timestamp": 1796485791.67346
+  },
+  {
+    "episode": 1261,
+    "timesteps": 52256,
+    "score": -0.11,
+    "length": 98,
+    "outcome": "stabilizing",
+    "timestamp": 1796485792.0302658
+  },
+  {
+    "episode": 1276,
+    "timesteps": 53144,
+    "score": -76.38,
+    "length": 97,
+    "outcome": "stabilizing",
+    "timestamp": 1796485792.4400384
+  },
+  {
+    "episode": 1291,
+    "timesteps": 53920,
+    "score": -103.83,
+    "length": 132,
+    "outcome": "crashed",
+    "timestamp": 1796485792.8429067
+  },
+  {
+    "episode": 1305,
+    "timesteps": 54448,
+    "score": -235.3,
+    "length": 187,
+    "outcome": "crashed",
+    "timestamp": 1796485793.100742
+  },
+  {
+    "episode": 1320,
+    "timesteps": 55288,
+    "score": -80.15,
+    "length": 139,
+    "outcome": "crashed",
+    "timestamp": 1796485793.4730787
+  },
+  {
+    "episode": 1335,
+    "timesteps": 55992,
+    "score": -160.85,
+    "length": 136,
+    "outcome": "crashed",
+    "timestamp": 1796485793.7943952
+  },
+  {
+    "episode": 1350,
+    "timesteps": 56504,
+    "score": -135.99,
+    "length": 86,
+    "outcome": "crashed",
+    "timestamp": 1796485794.0359504
+  },
+  {
+    "episode": 1365,
+    "timesteps": 57344,
+    "score": -14.55,
+    "length": 153,
+    "outcome": "stabilizing",
+    "timestamp": 1796485794.4068766
+  },
+  {
+    "episode": 1379,
+    "timesteps": 57904,
+    "score": -189.28,
+    "length": 101,
+    "outcome": "crashed",
+    "timestamp": 1796485802.3721378
+  },
+  {
+    "episode": 1394,
+    "timesteps": 58592,
+    "score": -54.18,
+    "length": 136,
+    "outcome": "stabilizing",
+    "timestamp": 1796485802.6995041
+  },
+  {
+    "episode": 1409,
+    "timesteps": 59272,
+    "score": -35.11,
+    "length": 125,
+    "outcome": "stabilizing",
+    "timestamp": 1796485803.0104203
+  },
+  {
+    "episode": 1424,
+    "timesteps": 59856,
+    "score": -20.96,
+    "length": 123,
+    "outcome": "stabilizing",
+    "timestamp": 1796485803.2746906
+  },
+  {
+    "episode": 1439,
+    "timesteps": 60736,
+    "score": -154.6,
+    "length": 121,
+    "outcome": "crashed",
+    "timestamp": 1796485803.649214
+  },
+  {
+    "episode": 1454,
+    "timesteps": 61240,
+    "score": -50.83,
+    "length": 74,
+    "outcome": "stabilizing",
+    "timestamp": 1796485803.891291
+  },
+  {
+    "episode": 1468,
+    "timesteps": 62072,
+    "score": -63.01,
+    "length": 163,
+    "outcome": "stabilizing",
+    "timestamp": 1796485804.2604735
+  },
+  {
+    "episode": 1483,
+    "timesteps": 62840,
+    "score": -35.5,
+    "length": 96,
+    "outcome": "stabilizing",
+    "timestamp": 1796485804.61421
+  },
+  {
+    "episode": 1498,
+    "timesteps": 63376,
+    "score": -90.35,
+    "length": 84,
+    "outcome": "crashed",
+    "timestamp": 1796485804.867491
+  },
+  {
+    "episode": 1513,
+    "timesteps": 64072,
+    "score": -102.72,
+    "length": 89,
+    "outcome": "crashed",
+    "timestamp": 1796485805.2421167
+  },
+  {
+    "episode": 1528,
+    "timesteps": 64968,
+    "score": -70.59,
+    "length": 86,
+    "outcome": "stabilizing",
+    "timestamp": 1796485805.6442702
+  },
+  {
+    "episode": 1542,
+    "timesteps": 65560,
+    "score": -33.74,
+    "length": 74,
+    "outcome": "stabilizing",
+    "timestamp": 1796485811.327808
+  },
+  {
+    "episode": 1557,
+    "timesteps": 66264,
+    "score": -36.26,
+    "length": 156,
+    "outcome": "stabilizing",
+    "timestamp": 1796485811.5059662
+  },
+  {
+    "episode": 1572,
+    "timesteps": 67000,
+    "score": -133.94,
+    "length": 101,
+    "outcome": "crashed",
+    "timestamp": 1796485811.6845388
+  },
+  {
+    "episode": 1587,
+    "timesteps": 67864,
+    "score": -217.11,
+    "length": 181,
+    "outcome": "crashed",
+    "timestamp": 1796485811.925937
+  },
+  {
+    "episode": 1602,
+    "timesteps": 68544,
+    "score": -25.9,
+    "length": 152,
+    "outcome": "stabilizing",
+    "timestamp": 1796485812.0949087
+  },
+  {
+    "episode": 1617,
+    "timesteps": 69424,
+    "score": -21.01,
+    "length": 87,
+    "outcome": "stabilizing",
+    "timestamp": 1796485812.324366
+  },
+  {
+    "episode": 1631,
+    "timesteps": 70264,
+    "score": -54.94,
+    "length": 136,
+    "outcome": "stabilizing",
+    "timestamp": 1796485812.5303323
+  },
+  {
+    "episode": 1646,
+    "timesteps": 71056,
+    "score": -34.4,
+    "length": 138,
+    "outcome": "stabilizing",
+    "timestamp": 1796485812.722261
+  },
+  {
+    "episode": 1661,
+    "timesteps": 71872,
+    "score": -87.43,
+    "length": 102,
+    "outcome": "crashed",
+    "timestamp": 1796485812.8878033
+  },
+  {
+    "episode": 1676,
+    "timesteps": 72488,
+    "score": -73.41,
+    "length": 116,
+    "outcome": "stabilizing",
+    "timestamp": 1796485813.0162854
+  },
+  {
+    "episode": 1691,
+    "timesteps": 73328,
+    "score": -42.91,
+    "length": 93,
+    "outcome": "stabilizing",
+    "timestamp": 1796485813.2073376
+  },
+  {
+    "episode": 1706,
+    "timesteps": 74096,
+    "score": -55.34,
+    "length": 96,
+    "outcome": "stabilizing",
+    "timestamp": 1796485820.3215325
+  },
+  {
+    "episode": 1720,
+    "timesteps": 74576,
+    "score": -124.76,
+    "length": 125,
+    "outcome": "crashed",
+    "timestamp": 1796485820.460565
+  },
+  {
+    "episode": 1735,
+    "timesteps": 75544,
+    "score": -8.2,
+    "length": 180,
+    "outcome": "stabilizing",
+    "timestamp": 1796485820.7575312
+  },
+  {
+    "episode": 1750,
+    "timesteps": 76360,
+    "score": -45.09,
+    "length": 95,
+    "outcome": "stabilizing",
+    "timestamp": 1796485821.0757637
+  },
+  {
+    "episode": 1765,
+    "timesteps": 77040,
+    "score": 11.68,
+    "length": 155,
+    "outcome": "stabilizing",
+    "timestamp": 1796485821.2909148
+  },
+  {
+    "episode": 1780,
+    "timesteps": 78144,
+    "score": -71.26,
+    "length": 138,
+    "outcome": "stabilizing",
+    "timestamp": 1796485821.6391282
+  },
+  {
+    "episode": 1794,
+    "timesteps": 78976,
+    "score": -56.39,
+    "length": 141,
+    "outcome": "stabilizing",
+    "timestamp": 1796485821.9172573
+  },
+  {
+    "episode": 1809,
+    "timesteps": 79496,
+    "score": -43.95,
+    "length": 112,
+    "outcome": "stabilizing",
+    "timestamp": 1796485822.0903103
+  },
+  {
+    "episode": 1824,
+    "timesteps": 80392,
+    "score": -39.82,
+    "length": 169,
+    "outcome": "stabilizing",
+    "timestamp": 1796485822.348128
+  },
+  {
+    "episode": 1839,
+    "timesteps": 81096,
+    "score": -82.78,
+    "length": 178,
+    "outcome": "crashed",
+    "timestamp": 1796485822.738047
+  },
+  {
+    "episode": 1854,
+    "timesteps": 81888,
+    "score": -63.53,
+    "length": 99,
+    "outcome": "stabilizing",
+    "timestamp": 1796485823.062943
+  },
+  {
+    "episode": 1869,
+    "timesteps": 82832,
+    "score": -11.56,
+    "length": 118,
+    "outcome": "stabilizing",
+    "timestamp": 1796485831.9861062
+  },
+  {
+    "episode": 1883,
+    "timesteps": 83768,
+    "score": -46.75,
+    "length": 117,
+    "outcome": "stabilizing",
+    "timestamp": 1796485832.645635
+  },
+  {
+    "episode": 1898,
+    "timesteps": 84968,
+    "score": -46.54,
+    "length": 88,
+    "outcome": "stabilizing",
+    "timestamp": 1796485833.5280373
+  },
+  {
+    "episode": 1913,
+    "timesteps": 85920,
+    "score": -41.45,
+    "length": 119,
+    "outcome": "stabilizing",
+    "timestamp": 1796485834.242552
+  },
+  {
+    "episode": 1928,
+    "timesteps": 86776,
+    "score": -55.62,
+    "length": 84,
+    "outcome": "stabilizing",
+    "timestamp": 1796485834.9225433
+  },
+  {
+    "episode": 1943,
+    "timesteps": 87720,
+    "score": -41.9,
+    "length": 154,
+    "outcome": "stabilizing",
+    "timestamp": 1796485835.6484442
+  },
+  {
+    "episode": 1958,
+    "timesteps": 88576,
+    "score": -86.69,
+    "length": 107,
+    "outcome": "crashed",
+    "timestamp": 1796485836.2956505
+  },
+  {
+    "episode": 1972,
+    "timesteps": 89328,
+    "score": -41.18,
+    "length": 124,
+    "outcome": "stabilizing",
+    "timestamp": 1796485836.8572083
+  },
+  {
+    "episode": 1987,
+    "timesteps": 90248,
+    "score": -56.23,
+    "length": 112,
+    "outcome": "stabilizing",
+    "timestamp": 1796485846.1603222
+  },
+  {
+    "episode": 2002,
+    "timesteps": 90928,
+    "score": -62.31,
+    "length": 147,
+    "outcome": "stabilizing",
+    "timestamp": 1796485846.5272164
+  },
+  {
+    "episode": 2017,
+    "timesteps": 91968,
+    "score": -102.43,
+    "length": 191,
+    "outcome": "crashed",
+    "timestamp": 1796485847.0387554
+  },
+  {
+    "episode": 2032,
+    "timesteps": 93064,
+    "score": 46.14,
+    "length": 117,
+    "outcome": "stabilizing",
+    "timestamp": 1796485847.5494497
+  },
+  {
+    "episode": 2046,
+    "timesteps": 93984,
+    "score": -14.22,
+    "length": 130,
+    "outcome": "stabilizing",
+    "timestamp": 1796485847.9802032
+  },
+  {
+    "episode": 2061,
+    "timesteps": 94752,
+    "score": -14.22,
+    "length": 188,
+    "outcome": "stabilizing",
+    "timestamp": 1796485848.3293557
+  },
+  {
+    "episode": 2076,
+    "timesteps": 95296,
+    "score": -94.64,
+    "length": 164,
+    "outcome": "crashed",
+    "timestamp": 1796485848.607239
+  },
+  {
+    "episode": 2091,
+    "timesteps": 96296,
+    "score": -5.03,
+    "length": 125,
+    "outcome": "stabilizing",
+    "timestamp": 1796485849.1075764
+  },
+  {
+    "episode": 2106,
+    "timesteps": 97176,
+    "score": -65.79,
+    "length": 151,
+    "outcome": "stabilizing",
+    "timestamp": 1796485849.5694747
+  },
+  {
+    "episode": 2121,
+    "timesteps": 98120,
+    "score": -45.87,
+    "length": 118,
+    "outcome": "stabilizing",
+    "timestamp": 1796485850.0688121
+  },
+  {
+    "episode": 2135,
+    "timesteps": 99360,
+    "score": -83.78,
+    "length": 171,
+    "outcome": "crashed",
+    "timestamp": 1796485858.4012928
+  },
+  {
+    "episode": 2150,
+    "timesteps": 99816,
+    "score": -10.93,
+    "length": 212,
+    "outcome": "stabilizing",
+    "timestamp": 1796485858.6631575
+  },
+  {
+    "episode": 2165,
+    "timesteps": 101352,
+    "score": -80.57,
+    "length": 200,
+    "outcome": "crashed",
+    "timestamp": 1796485859.6274781
+  },
+  {
+    "episode": 2180,
+    "timesteps": 102344,
+    "score": -2.64,
+    "length": 130,
+    "outcome": "stabilizing",
+    "timestamp": 1796485860.201418
+  },
+  {
+    "episode": 2195,
+    "timesteps": 103208,
+    "score": 7.91,
+    "length": 143,
+    "outcome": "stabilizing",
+    "timestamp": 1796485860.719131
+  },
+  {
+    "episode": 2209,
+    "timesteps": 104400,
+    "score": -95.68,
+    "length": 194,
+    "outcome": "crashed",
+    "timestamp": 1796485861.5240633
+  },
+  {
+    "episode": 2224,
+    "timesteps": 105872,
+    "score": -2.74,
+    "length": 192,
+    "outcome": "stabilizing",
+    "timestamp": 1796485862.589513
+  },
+  {
+    "episode": 2239,
+    "timesteps": 107320,
+    "score": -64.57,
+    "length": 181,
+    "outcome": "stabilizing",
+    "timestamp": 1796485870.8005266
+  },
+  {
+    "episode": 2254,
+    "timesteps": 109144,
+    "score": -91.99,
+    "length": 278,
+    "outcome": "crashed",
+    "timestamp": 1796485872.2514715
+  },
+  {
+    "episode": 2269,
+    "timesteps": 110560,
+    "score": -35.65,
+    "length": 154,
+    "outcome": "stabilizing",
+    "timestamp": 1796485873.185632
+  },
+  {
+    "episode": 2284,
+    "timesteps": 111416,
+    "score": -28.83,
+    "length": 215,
+    "outcome": "stabilizing",
+    "timestamp": 1796485873.8024285
+  },
+  {
+    "episode": 2298,
+    "timesteps": 113240,
+    "score": -45.21,
+    "length": 229,
+    "outcome": "stabilizing",
+    "timestamp": 1796485875.1414437
+  },
+  {
+    "episode": 2313,
+    "timesteps": 115216,
+    "score": -6.84,
+    "length": 247,
+    "outcome": "stabilizing",
+    "timestamp": 1796485883.3319628
+  },
+  {
+    "episode": 2328,
+    "timesteps": 117632,
+    "score": -45.24,
+    "length": 184,
+    "outcome": "stabilizing",
+    "timestamp": 1796485885.5844555
+  },
+  {
+    "episode": 2343,
+    "timesteps": 119152,
+    "score": 7.19,
+    "length": 169,
+    "outcome": "stabilizing",
+    "timestamp": 1796485886.9644756
+  },
+  {
+    "episode": 2358,
+    "timesteps": 120704,
+    "score": -61.16,
+    "length": 211,
+    "outcome": "stabilizing",
+    "timestamp": 1796485888.493193
+  },
+  {
+    "episode": 2373,
+    "timesteps": 123608,
+    "score": 7.44,
+    "length": 192,
+    "outcome": "stabilizing",
+    "timestamp": 1796485898.9077995
+  },
+  {
+    "episode": 2387,
+    "timesteps": 125344,
+    "score": -13.09,
+    "length": 170,
+    "outcome": "stabilizing",
+    "timestamp": 1796485900.873405
+  },
+  {
+    "episode": 2402,
+    "timesteps": 127224,
+    "score": -18.55,
+    "length": 231,
+    "outcome": "stabilizing",
+    "timestamp": 1796485902.9247134
+  },
+  {
+    "episode": 2417,
+    "timesteps": 128472,
+    "score": 148.46,
+    "length": 1000,
+    "outcome": "landed",
+    "timestamp": 1796485904.178485
+  },
+  {
+    "episode": 2432,
+    "timesteps": 129952,
+    "score": -33.1,
+    "length": 237,
+    "outcome": "stabilizing",
+    "timestamp": 1796485905.4818888
+  },
+  {
+    "episode": 2447,
+    "timesteps": 132072,
+    "score": 107.43,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485911.46526
+  },
+  {
+    "episode": 2461,
+    "timesteps": 134232,
+    "score": -59.45,
+    "length": 247,
+    "outcome": "stabilizing",
+    "timestamp": 1796485913.5302868
+  },
+  {
+    "episode": 2476,
+    "timesteps": 137368,
+    "score": -9.17,
+    "length": 295,
+    "outcome": "stabilizing",
+    "timestamp": 1796485917.6989017
+  },
+  {
+    "episode": 2491,
+    "timesteps": 140328,
+    "score": 126.49,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485928.79837
+  },
+  {
+    "episode": 2506,
+    "timesteps": 142344,
+    "score": -53.18,
+    "length": 421,
+    "outcome": "stabilizing",
+    "timestamp": 1796485931.276663
+  },
+  {
+    "episode": 2521,
+    "timesteps": 145888,
+    "score": 63.88,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485936.1166625
+  },
+  {
+    "episode": 2536,
+    "timesteps": 150320,
+    "score": 18.1,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485949.8897753
+  },
+  {
+    "episode": 2550,
+    "timesteps": 154224,
+    "score": -116.3,
+    "length": 178,
+    "outcome": "crashed",
+    "timestamp": 1796485956.5288537
+  },
+  {
+    "episode": 2565,
+    "timesteps": 157512,
+    "score": 94.38,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485968.6126285
+  },
+  {
+    "episode": 2580,
+    "timesteps": 165064,
+    "score": 58.6,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796485987.806304
+  },
+  {
+    "episode": 2595,
+    "timesteps": 167784,
+    "score": -39.03,
+    "length": 340,
+    "outcome": "stabilizing",
+    "timestamp": 1796485992.783758
+  },
+  {
+    "episode": 2610,
+    "timesteps": 171304,
+    "score": -175.37,
+    "length": 405,
+    "outcome": "crashed",
+    "timestamp": 1796485998.6326244
+  },
+  {
+    "episode": 2625,
+    "timesteps": 177888,
+    "score": 32.39,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486017.757201
+  },
+  {
+    "episode": 2639,
+    "timesteps": 181440,
+    "score": -51.27,
+    "length": 251,
+    "outcome": "stabilizing",
+    "timestamp": 1796486027.0232313
+  },
+  {
+    "episode": 2654,
+    "timesteps": 186744,
+    "score": 86.9,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486033.380147
+  },
+  {
+    "episode": 2669,
+    "timesteps": 192200,
+    "score": 72.7,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486045.3697274
+  },
+  {
+    "episode": 2684,
+    "timesteps": 196128,
+    "score": -111.48,
+    "length": 491,
+    "outcome": "crashed",
+    "timestamp": 1796486050.6554098
+  },
+  {
+    "episode": 2699,
+    "timesteps": 201888,
+    "score": 27.12,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486063.144341
+  },
+  {
+    "episode": 2713,
+    "timesteps": 207416,
+    "score": -16.48,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486075.4987354
+  },
+  {
+    "episode": 2728,
+    "timesteps": 213864,
+    "score": 76.85,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486090.0867536
+  },
+  {
+    "episode": 2743,
+    "timesteps": 220128,
+    "score": 17.92,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486099.265868
+  },
+  {
+    "episode": 2758,
+    "timesteps": 225888,
+    "score": 100.07,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486115.1667593
+  },
+  {
+    "episode": 2773,
+    "timesteps": 231416,
+    "score": 92.01,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486142.223131
+  },
+  {
+    "episode": 2788,
+    "timesteps": 236128,
+    "score": 57.61,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486151.6174169
+  },
+  {
+    "episode": 2802,
+    "timesteps": 241088,
+    "score": 169.76,
+    "length": 900,
+    "outcome": "landed",
+    "timestamp": 1796486171.9789672
+  },
+  {
+    "episode": 2817,
+    "timesteps": 247528,
+    "score": 98.87,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486199.8736994
+  },
+  {
+    "episode": 2832,
+    "timesteps": 254112,
+    "score": 156.43,
+    "length": 1000,
+    "outcome": "landed",
+    "timestamp": 1796486225.3547263
+  },
+  {
+    "episode": 2847,
+    "timesteps": 256392,
+    "score": 134.42,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486229.5262444
+  },
+  {
+    "episode": 2862,
+    "timesteps": 262112,
+    "score": 102.91,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486239.0733938
+  },
+  {
+    "episode": 2876,
+    "timesteps": 266832,
+    "score": 136.71,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486257.2880063
+  },
+  {
+    "episode": 2891,
+    "timesteps": 271712,
+    "score": 92.51,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486278.1974235
+  },
+  {
+    "episode": 2906,
+    "timesteps": 278128,
+    "score": 85.24,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486289.6533134
+  },
+  {
+    "episode": 2921,
+    "timesteps": 282032,
+    "score": 89.37,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486307.4308567
+  },
+  {
+    "episode": 2936,
+    "timesteps": 288192,
+    "score": 108.25,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486331.6639063
+  },
+  {
+    "episode": 2951,
+    "timesteps": 291344,
+    "score": 111.37,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486337.1117408
+  },
+  {
+    "episode": 2965,
+    "timesteps": 297672,
+    "score": 93.82,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486357.5761206
+  },
+  {
+    "episode": 2980,
+    "timesteps": 304192,
+    "score": 105.67,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796486377.4871702
+  },
+  {
+    "episode": 3000,
+    "timesteps": 309216,
+    "score": 240.819,
+    "length": 330,
+    "outcome": "landed",
+    "timestamp": 1796486385.2354186
+  },
+  {
+    "episode": 3001,
+    "timesteps": 1148,
+    "score": -8.19,
+    "length": 287,
+    "outcome": "stabilizing",
+    "timestamp": 1796486999.4198585
+  },
+  {
+    "episode": 3002,
+    "timesteps": 1488,
+    "score": 220.2,
+    "length": 372,
+    "outcome": "landed",
+    "timestamp": 1796486999.9051666
+  },
+  {
+    "episode": 3003,
+    "timesteps": 1532,
+    "score": 267.37,
+    "length": 383,
+    "outcome": "landed",
+    "timestamp": 1796486999.9549093
+  },
+  {
+    "episode": 3004,
+    "timesteps": 2440,
+    "score": 243.28,
+    "length": 323,
+    "outcome": "landed",
+    "timestamp": 1796487001.1072748
+  },
+  {
+    "episode": 3005,
+    "timesteps": 2504,
+    "score": -8.69,
+    "length": 254,
+    "outcome": "stabilizing",
+    "timestamp": 1796487001.2012126
+  },
+  {
+    "episode": 3006,
+    "timesteps": 2824,
+    "score": 236.96,
+    "length": 323,
+    "outcome": "landed",
+    "timestamp": 1796487001.5987165
+  },
+  {
+    "episode": 3007,
+    "timesteps": 3876,
+    "score": 233.32,
+    "length": 359,
+    "outcome": "landed",
+    "timestamp": 1796487003.032952
+  },
+  {
+    "episode": 3008,
+    "timesteps": 3944,
+    "score": 228.92,
+    "length": 360,
+    "outcome": "landed",
+    "timestamp": 1796487003.1362638
+  },
+  {
+    "episode": 3009,
+    "timesteps": 4000,
+    "score": 76.93,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796487003.2052536
+  },
+  {
+    "episode": 3010,
+    "timesteps": 4236,
+    "score": 218.7,
+    "length": 353,
+    "outcome": "landed",
+    "timestamp": 1796487004.7741182
+  },
+  {
+    "episode": 3011,
+    "timesteps": 5288,
+    "score": -16.24,
+    "length": 263,
+    "outcome": "stabilizing",
+    "timestamp": 1796487005.8833477
+  },
+  {
+    "episode": 3012,
+    "timesteps": 5300,
+    "score": 227.82,
+    "length": 356,
+    "outcome": "landed",
+    "timestamp": 1796487005.9022593
+  },
+  {
+    "episode": 3013,
+    "timesteps": 5308,
+    "score": 215.43,
+    "length": 327,
+    "outcome": "landed",
+    "timestamp": 1796487005.910229
+  },
+  {
+    "episode": 3014,
+    "timesteps": 5388,
+    "score": 235.95,
+    "length": 361,
+    "outcome": "landed",
+    "timestamp": 1796487005.9587898
+  },
+  {
+    "episode": 3015,
+    "timesteps": 6640,
+    "score": -2.33,
+    "length": 338,
+    "outcome": "stabilizing",
+    "timestamp": 1796487007.1253233
+  },
+  {
+    "episode": 3016,
+    "timesteps": 6676,
+    "score": 10.35,
+    "length": 322,
+    "outcome": "stabilizing",
+    "timestamp": 1796487007.1744728
+  },
+  {
+    "episode": 3017,
+    "timesteps": 7012,
+    "score": 232.56,
+    "length": 428,
+    "outcome": "landed",
+    "timestamp": 1796487007.600666
+  },
+  {
+    "episode": 3018,
+    "timesteps": 7516,
+    "score": 178.03,
+    "length": 552,
+    "outcome": "landed",
+    "timestamp": 1796487008.1535592
+  },
+  {
+    "episode": 3019,
+    "timesteps": 7632,
+    "score": -29.41,
+    "length": 239,
+    "outcome": "stabilizing",
+    "timestamp": 1796487008.259083
+  },
+  {
+    "episode": 3020,
+    "timesteps": 7976,
+    "score": 268.12,
+    "length": 334,
+    "outcome": "landed",
+    "timestamp": 1796487008.5906918
+  },
+  {
+    "episode": 3021,
+    "timesteps": 8792,
+    "score": 263.42,
+    "length": 445,
+    "outcome": "landed",
+    "timestamp": 1796487010.636037
+  },
+  {
+    "episode": 3022,
+    "timesteps": 8940,
+    "score": 248.16,
+    "length": 356,
+    "outcome": "landed",
+    "timestamp": 1796487010.8044038
+  },
+  {
+    "episode": 3023,
+    "timesteps": 9416,
+    "score": 251.63,
+    "length": 360,
+    "outcome": "landed",
+    "timestamp": 1796487011.315308
+  },
+  {
+    "episode": 3024,
+    "timesteps": 10228,
+    "score": 256.66,
+    "length": 359,
+    "outcome": "landed",
+    "timestamp": 1796487012.1715262
+  },
+  {
+    "episode": 3025,
+    "timesteps": 10368,
+    "score": 147.77,
+    "length": 684,
+    "outcome": "landed",
+    "timestamp": 1796487012.3063629
+  },
+  {
+    "episode": 3026,
+    "timesteps": 10424,
+    "score": 286.34,
+    "length": 371,
+    "outcome": "landed",
+    "timestamp": 1796487012.3521001
+  },
+  {
+    "episode": 3027,
+    "timesteps": 10836,
+    "score": 246.8,
+    "length": 355,
+    "outcome": "landed",
+    "timestamp": 1796487012.683511
+  },
+  {
+    "episode": 3028,
+    "timesteps": 11428,
+    "score": 5.06,
+    "length": 251,
+    "outcome": "stabilizing",
+    "timestamp": 1796487013.303509
+  },
+  {
+    "episode": 3029,
+    "timesteps": 11632,
+    "score": 258.15,
+    "length": 316,
+    "outcome": "landed",
+    "timestamp": 1796487013.569073
+  },
+  {
+    "episode": 3030,
+    "timesteps": 11668,
+    "score": 255.28,
+    "length": 360,
+    "outcome": "landed",
+    "timestamp": 1796487013.608779
+  },
+  {
+    "episode": 3031,
+    "timesteps": 12140,
+    "score": 233.37,
+    "length": 326,
+    "outcome": "landed",
+    "timestamp": 1796487014.035539
+  },
+  {
+    "episode": 3032,
+    "timesteps": 12672,
+    "score": 260.0,
+    "length": 311,
+    "outcome": "landed",
+    "timestamp": 1796487015.7575028
+  },
+  {
+    "episode": 3033,
+    "timesteps": 13236,
+    "score": 269.67,
+    "length": 392,
+    "outcome": "landed",
+    "timestamp": 1796487016.4446957
+  },
+  {
+    "episode": 3034,
+    "timesteps": 13528,
+    "score": 220.8,
+    "length": 347,
+    "outcome": "landed",
+    "timestamp": 1796487016.8888452
+  },
+  {
+    "episode": 3035,
+    "timesteps": 13664,
+    "score": 191.05,
+    "length": 508,
+    "outcome": "landed",
+    "timestamp": 1796487017.0376387
+  },
+  {
+    "episode": 3036,
+    "timesteps": 14116,
+    "score": 243.71,
+    "length": 361,
+    "outcome": "landed",
+    "timestamp": 1796487017.4491758
+  },
+  {
+    "episode": 3037,
+    "timesteps": 14464,
+    "score": 209.3,
+    "length": 307,
+    "outcome": "landed",
+    "timestamp": 1796487017.7897065
+  },
+  {
+    "episode": 3038,
+    "timesteps": 14712,
+    "score": -44.6,
+    "length": 296,
+    "outcome": "stabilizing",
+    "timestamp": 1796487018.0192327
+  },
+  {
+    "episode": 3039,
+    "timesteps": 14992,
+    "score": 223.83,
+    "length": 332,
+    "outcome": "landed",
+    "timestamp": 1796487018.2989604
+  },
+  {
+    "episode": 3040,
+    "timesteps": 15428,
+    "score": 241.53,
+    "length": 328,
+    "outcome": "landed",
+    "timestamp": 1796487018.7647457
+  },
+  {
+    "episode": 3041,
+    "timesteps": 15744,
+    "score": 248.17,
+    "length": 320,
+    "outcome": "landed",
+    "timestamp": 1796487019.0899482
+  },
+  {
+    "episode": 3042,
+    "timesteps": 16108,
+    "score": 228.43,
+    "length": 349,
+    "outcome": "landed",
+    "timestamp": 1796487019.4250503
+  },
+  {
+    "episode": 3043,
+    "timesteps": 16240,
+    "score": 33.86,
+    "length": 312,
+    "outcome": "stabilizing",
+    "timestamp": 1796487019.5365796
+  },
+  {
+    "episode": 3044,
+    "timesteps": 16424,
+    "score": 42.1,
+    "length": 249,
+    "outcome": "stabilizing",
+    "timestamp": 1796487020.9821255
+  },
+  {
+    "episode": 3045,
+    "timesteps": 17580,
+    "score": 226.4,
+    "length": 335,
+    "outcome": "landed",
+    "timestamp": 1796487022.136809
+  },
+  {
+    "episode": 3046,
+    "timesteps": 17640,
+    "score": 254.04,
+    "length": 474,
+    "outcome": "landed",
+    "timestamp": 1796487022.2063568
+  },
+  {
+    "episode": 3047,
+    "timesteps": 17812,
+    "score": 252.58,
+    "length": 347,
+    "outcome": "landed",
+    "timestamp": 1796487022.40173
+  },
+  {
+    "episode": 3048,
+    "timesteps": 18324,
+    "score": 198.96,
+    "length": 554,
+    "outcome": "landed",
+    "timestamp": 1796487022.9257686
+  },
+  {
+    "episode": 3049,
+    "timesteps": 18948,
+    "score": 236.97,
+    "length": 327,
+    "outcome": "landed",
+    "timestamp": 1796487023.5772133
+  },
+  {
+    "episode": 3050,
+    "timesteps": 18972,
+    "score": 239.38,
+    "length": 348,
+    "outcome": "landed",
+    "timestamp": 1796487023.6005065
+  },
+  {
+    "episode": 3051,
+    "timesteps": 19028,
+    "score": 252.81,
+    "length": 304,
+    "outcome": "landed",
+    "timestamp": 1796487023.6437616
+  },
+  {
+    "episode": 3052,
+    "timesteps": 19432,
+    "score": 259.01,
+    "length": 277,
+    "outcome": "landed",
+    "timestamp": 1796487023.9735973
+  },
+  {
+    "episode": 3053,
+    "timesteps": 19912,
+    "score": 17.52,
+    "length": 221,
+    "outcome": "stabilizing",
+    "timestamp": 1796487024.390673
+  },
+  {
+    "episode": 3054,
+    "timesteps": 20156,
+    "score": 265.2,
+    "length": 296,
+    "outcome": "landed",
+    "timestamp": 1796487024.6472898
+  },
+  {
+    "episode": 3055,
+    "timesteps": 20308,
+    "score": 251.79,
+    "length": 340,
+    "outcome": "landed",
+    "timestamp": 1796487024.7999935
+  },
+  {
+    "episode": 3056,
+    "timesteps": 21012,
+    "score": 292.19,
+    "length": 395,
+    "outcome": "landed",
+    "timestamp": 1796487026.5860329
+  },
+  {
+    "episode": 3057,
+    "timesteps": 21372,
+    "score": 19.7,
+    "length": 266,
+    "outcome": "stabilizing",
+    "timestamp": 1796487026.9224148
+  },
+  {
+    "episode": 3058,
+    "timesteps": 21460,
+    "score": 278.58,
+    "length": 387,
+    "outcome": "landed",
+    "timestamp": 1796487027.0061624
+  },
+  {
+    "episode": 3059,
+    "timesteps": 21468,
+    "score": 226.19,
+    "length": 328,
+    "outcome": "landed",
+    "timestamp": 1796487027.0129106
+  },
+  {
+    "episode": 3060,
+    "timesteps": 21820,
+    "score": -5.94,
+    "length": 202,
+    "outcome": "stabilizing",
+    "timestamp": 1796487027.242523
+  },
+  {
+    "episode": 3061,
+    "timesteps": 22404,
+    "score": 25.11,
+    "length": 234,
+    "outcome": "stabilizing",
+    "timestamp": 1796487027.7137034
+  },
+  {
+    "episode": 3062,
+    "timesteps": 22716,
+    "score": 251.6,
+    "length": 336,
+    "outcome": "landed",
+    "timestamp": 1796487028.0481887
+  },
+  {
+    "episode": 3063,
+    "timesteps": 23032,
+    "score": 251.14,
+    "length": 393,
+    "outcome": "landed",
+    "timestamp": 1796487028.4450474
+  },
+  {
+    "episode": 3064,
+    "timesteps": 23080,
+    "score": 227.77,
+    "length": 315,
+    "outcome": "landed",
+    "timestamp": 1796487028.480743
+  },
+  {
+    "episode": 3065,
+    "timesteps": 23740,
+    "score": 15.39,
+    "length": 256,
+    "outcome": "stabilizing",
+    "timestamp": 1796487028.9968266
+  },
+  {
+    "episode": 3066,
+    "timesteps": 23824,
+    "score": 290.65,
+    "length": 355,
+    "outcome": "landed",
+    "timestamp": 1796487029.0629354
+  },
+  {
+    "episode": 3067,
+    "timesteps": 24320,
+    "score": 267.79,
+    "length": 322,
+    "outcome": "landed",
+    "timestamp": 1796487029.484441
+  },
+  {
+    "episode": 3068,
+    "timesteps": 24468,
+    "score": 279.73,
+    "length": 347,
+    "outcome": "landed",
+    "timestamp": 1796487029.600459
+  },
+  {
+    "episode": 3069,
+    "timesteps": 24928,
+    "score": 261.64,
+    "length": 297,
+    "outcome": "landed",
+    "timestamp": 1796487031.2836065
+  },
+  {
+    "episode": 3070,
+    "timesteps": 25188,
+    "score": 220.05,
+    "length": 341,
+    "outcome": "landed",
+    "timestamp": 1796487031.5258563
+  },
+  {
+    "episode": 3071,
+    "timesteps": 25324,
+    "score": 33.29,
+    "length": 251,
+    "outcome": "stabilizing",
+    "timestamp": 1796487031.6396797
+  },
+  {
+    "episode": 3072,
+    "timesteps": 25776,
+    "score": 267.56,
+    "length": 327,
+    "outcome": "landed",
+    "timestamp": 1796487032.0496304
+  },
+  {
+    "episode": 3073,
+    "timesteps": 26236,
+    "score": 290.21,
+    "length": 327,
+    "outcome": "landed",
+    "timestamp": 1796487032.4506335
+  },
+  {
+    "episode": 3074,
+    "timesteps": 26452,
+    "score": 265.84,
+    "length": 316,
+    "outcome": "landed",
+    "timestamp": 1796487032.6621733
+  },
+  {
+    "episode": 3075,
+    "timesteps": 26508,
+    "score": 234.9,
+    "length": 296,
+    "outcome": "landed",
+    "timestamp": 1796487032.7089818
+  },
+  {
+    "episode": 3076,
+    "timesteps": 27472,
+    "score": 35.26,
+    "length": 241,
+    "outcome": "stabilizing",
+    "timestamp": 1796487033.618443
+  },
+  {
+    "episode": 3077,
+    "timesteps": 27716,
+    "score": 265.51,
+    "length": 316,
+    "outcome": "landed",
+    "timestamp": 1796487033.943765
+  },
+  {
+    "episode": 3078,
+    "timesteps": 28856,
+    "score": 261.87,
+    "length": 346,
+    "outcome": "landed",
+    "timestamp": 1796487036.6269844
+  },
+  {
+    "episode": 3079,
+    "timesteps": 29776,
+    "score": 116.22,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796487037.8132825
+  },
+  {
+    "episode": 3080,
+    "timesteps": 30220,
+    "score": 224.15,
+    "length": 341,
+    "outcome": "landed",
+    "timestamp": 1796487038.322315
+  },
+  {
+    "episode": 3081,
+    "timesteps": 30236,
+    "score": 111.08,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796487038.3356884
+  },
+  {
+    "episode": 3082,
+    "timesteps": 31156,
+    "score": 226.86,
+    "length": 345,
+    "outcome": "landed",
+    "timestamp": 1796487039.1822853
+  },
+  {
+    "episode": 3083,
+    "timesteps": 31524,
+    "score": 230.85,
+    "length": 322,
+    "outcome": "landed",
+    "timestamp": 1796487039.5828266
+  },
+  {
+    "episode": 3084,
+    "timesteps": 31696,
+    "score": 230.65,
+    "length": 369,
+    "outcome": "landed",
+    "timestamp": 1796487039.761277
+  },
+  {
+    "episode": 3085,
+    "timesteps": 31716,
+    "score": 106.89,
+    "length": 1000,
+    "outcome": "stabilizing",
+    "timestamp": 1796487039.7765846
+  }
+]

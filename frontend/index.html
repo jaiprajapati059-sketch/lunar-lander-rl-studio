@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunar Lander RL AI Studio — PPO MlpPolicy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Control & Live SCORE Bar -->
+    <header class="topbar">
+      <div class="brand-cluster">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <path d="M14 3L20 11L18 18H10L8 11L14 3Z" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M10 18L7 24M18 18L21 24M11 21H17" stroke="#E6EDF3" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 18L14 23L16 18" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Lunar Lander RL AI Studio</h1>
+          <div class="brand-sub">
+            <span class="pill pill-cyan">LunarLander-v3</span>
+            <span class="pill pill-slate" id="activePolicyBadge">PPO MlpPolicy</span>
+            <span class="pill pill-amber" id="modeBadge">LIVE ENV</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sim-transport">
+        <button id="btnPlayPause" class="btn btn-primary" type="button">
+          <span id="playPauseLabel">Play</span>
+        </button>
+        <button id="btnStep" class="btn btn-secondary" type="button" title="Advance 1 frame">Step</button>
+        <button id="btnReset" class="btn btn-secondary" type="button" title="Reset episode">Reset</button>
+        <div class="speed-group" role="group" aria-label="Playback speed">
+          <button class="speed-btn active" data-speed="1" type="button">1x</button>
+          <button class="speed-btn" data-speed="2" type="button">2x</button>
+          <button class="speed-btn" data-speed="5" type="button">5x</button>
+        </div>
+      </div>
+
+      <div class="score-cluster">
+        <div class="score-box">
+          <span class="score-caption">EPISODE SCORE</span>
+          <span id="liveScore" class="score-value mono">+0.0</span>
+        </div>
+        <div class="score-meta">
+          <div class="meta-line">Step <span id="liveStep" class="mono">0</span></div>
+          <span id="outcomeBadge" class="outcome-badge flying">READY</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="checkpoint-control">
+          <select id="checkpointSelect" aria-label="Select PPO checkpoint"></select>
+          <button id="btnSaveCheckpoint" class="btn btn-ghost" type="button" title="Save active policy checkpoint">Save</button>
+        </div>
+        <button id="btnQuickStart" class="btn btn-outline-cyan" type="button">Quick-Start</button>
+      </div>
+    </header>
+
+    <!-- Main Simulation + Neural Network & Reward Shaping Stage -->
+    <main class="main-grid">
+      <!-- Left: Physics Simulation & Telemetry -->
+      <section class="panel stage-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Box2D Flight Stage &amp; Vector Telemetry</h2>
+            <p class="panel-desc">Autonomous thruster control under gravity, inertia &amp; tilt — zero hardcoded flight rules</p>
+          </div>
+          <div class="thruster-pills" aria-label="Active thrusters">
+            <span id="pillLeft" class="thruster-pill">LEFT</span>
+            <span id="pillMain" class="thruster-pill">MAIN</span>
+            <span id="pillRight" class="thruster-pill">RIGHT</span>
+          </div>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="landerCanvas" width="900" height="540"></canvas>
+          <div class="canvas-hud-top">
+            <div class="hud-chip"><span>ALT Y</span><strong id="hudY" class="mono">1.42</strong></div>
+            <div class="hud-chip"><span>VEL Vy</span><strong id="hudVy" class="mono">+0.32</strong></div>
+            <div class="hud-chip"><span>TILT</span><strong id="hudAngle" class="mono">0.0°</strong></div>
+            <div class="hud-chip"><span>PAD</span><strong id="hudLegs" class="mono">0 / 2</strong></div>
+          </div>
+          <div class="canvas-legend">
+            <span><i class="dot dot-cyan"></i>Thrust Vector</span>
+            <span><i class="dot dot-amber"></i>Gravity Vector</span>
+            <span><i class="dot dot-green"></i>Safe Pad</span>
+          </div>
+        </div>
+
+        <!-- Frame Scrubber -->
+        <div class="scrubber-bar">
+          <label for="frameScrubber" class="mono">FRAME <span id="scrubberIndex">0</span>/<span id="scrubberMax">0</span></label>
+          <input id="frameScrubber" type="range" min="0" max="0" value="0" />
+          <div class="manual-override" title="Manual override single-step action">
+            <span class="override-label">Manual Step:</span>
+            <button class="mini-btn" data-manual="1" type="button">L</button>
+            <button class="mini-btn" data-manual="2" type="button">MAIN</button>
+            <button class="mini-btn" data-manual="3" type="button">R</button>
+            <button class="mini-btn" data-manual="0" type="button">COAST</button>
+          </div>
+        </div>
+
+        <!-- Sensory State Readouts + Environment Physics Config -->
+        <div class="telemetry-grid">
+          <div class="tele-card">
+            <span class="tele-label">Position (X, Y)</span>
+            <span id="telePos" class="tele-val mono">+0.00, +1.42</span>
+          </div>
+          <div class="tele-card">
+            <span class="tele-label">Speed (Vx, Vy)</span>
+            <span id="teleVel" class="tele-val mono">+0.00, +0.00</span>
+          </div>
+          <div class="tele-card">
+            <span class="tele-label">Tilt (θ, ω)</span>
+            <span id="teleTilt" class="tele-val mono">+0.0°, +0.00</span>
+          </div>
+          <div class="tele-card">
+            <span class="tele-label">Forces (G / T)</span>
+            <span id="teleForces" class="tele-val mono">-10.0 / 0.0</span>
+          </div>
+        </div>
+
+        <form id="physicsForm" class="physics-bar">
+          <label class="ctrl-item">
+            <span>Gravity <strong id="valGravity" class="mono">-10.0</strong></span>
+            <input id="inputGravity" type="range" min="-12" max="-2" step="0.5" value="-10" />
+          </label>
+          <label class="ctrl-item">
+            <span>Thrust <strong id="valThrust" class="mono">1.00x</strong></span>
+            <input id="inputThrust" type="range" min="0.5" max="1.5" step="0.05" value="1.0" />
+          </label>
+          <label class="ctrl-check">
+            <input id="inputWind" type="checkbox" />
+            <span>Wind &amp; Turbulence</span>
+          </label>
+          <label class="ctrl-seed">
+            <span>Seed</span>
+            <input id="inputSeed" type="number" min="0" max="99999" value="42" class="mono" />
+          </label>
+          <button class="btn btn-secondary btn-sm" type="submit">Apply &amp; Reset</button>
+        </form>
+      </section>
+
+      <!-- Right: Neural Network Policy + Reward Shaping Inspector -->
+      <aside class="inspector-col">
+        <!-- Neural Network Diagram -->
+        <section class="panel nn-panel">
+          <div class="panel-header compact">
+            <div>
+              <h2>MlpPolicy Neural Network</h2>
+              <p class="panel-desc" id="nnArchLabel">8 Inputs → 64 Tanh → 64 Tanh → 4 Actions</p>
+            </div>
+            <div class="value-chip">
+              <span>V(s)</span>
+              <strong id="nnValueEst" class="mono">+0.0</strong>
+            </div>
+          </div>
+          <div class="nn-canvas-wrap">
+            <canvas id="nnCanvas" width="460" height="236"></canvas>
+          </div>
+          <div class="action-probs-row" id="actionProbsRow">
+            <div class="prob-item" data-act="0"><span>COAST</span><div class="prob-bar"><i style="width:25%"></i></div><em class="mono">25%</em></div>
+            <div class="prob-item" data-act="1"><span>LEFT</span><div class="prob-bar"><i style="width:25%"></i></div><em class="mono">25%</em></div>
+            <div class="prob-item" data-act="2"><span>MAIN</span><div class="prob-bar"><i style="width:25%"></i></div><em class="mono">25%</em></div>
+            <div class="prob-item" data-act="3"><span>RIGHT</span><div class="prob-bar"><i style="width:25%"></i></div><em class="mono">25%</em></div>
+          </div>
+        </section>
+
+        <!-- Reward Shaping Visualizer & Step Inspector -->
+        <section class="panel reward-panel">
+          <div class="panel-header compact">
+            <div>
+              <h2>Reward Shaping Inspector</h2>
+              <p class="panel-desc">Step-level potential ΔΦ signals, fuel cost &amp; terminal events</p>
+            </div>
+            <div class="step-delta-chip">
+              <span>ΔR</span>
+              <strong id="stepDeltaReward" class="mono">+0.00</strong>
+            </div>
+          </div>
+
+          <div class="shaping-bars">
+            <div class="shape-row">
+              <span class="shape-name">+ closer</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barCloser" class="shape-fill"></div></div>
+              <span id="valCloser" class="shape-num mono">+0.00</span>
+            </div>
+            <div class="shape-row">
+              <span class="shape-name">+ slowing down</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barSlowing" class="shape-fill"></div></div>
+              <span id="valSlowing" class="shape-num mono">+0.00</span>
+            </div>
+            <div class="shape-row">
+              <span class="shape-name">+ upright</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barUpright" class="shape-fill"></div></div>
+              <span id="valUpright" class="shape-num mono">+0.00</span>
+            </div>
+            <div class="shape-row">
+              <span class="shape-name">+ leg contact</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barLegs" class="shape-fill"></div></div>
+              <span id="valLegs" class="shape-num mono">+0.00</span>
+            </div>
+            <div class="shape-row">
+              <span class="shape-name">- fuel cost</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barFuel" class="shape-fill"></div></div>
+              <span id="valFuel" class="shape-num mono">0.00</span>
+            </div>
+            <div class="shape-row">
+              <span class="shape-name">terminal (±100)</span>
+              <div class="shape-track"><div class="shape-center"></div><div id="barTerminal" class="shape-fill"></div></div>
+              <span id="valTerminal" class="shape-num mono">0.00</span>
+            </div>
+          </div>
+
+          <div class="step-log-wrap">
+            <div class="step-log-head mono">
+              <span>STEP</span><span>ACT</span><span>SHAPING</span><span>FUEL</span><span>SCORE</span>
+            </div>
+            <div id="stepLog" class="step-log"></div>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <!-- Bottom Strip: Milestones (#1 -> #500 -> #3,000) & Score Progression Chart -->
+    <section class="bottom-grid">
+      <!-- Milestone Cards -->
+      <div class="panel milestones-panel">
+        <div class="panel-header compact">
+          <div>
+            <h2>Convergence Milestones</h2>
+            <p class="panel-desc">Watch emergence from #1 crash to #3,000 smooth landing</p>
+          </div>
+          <button id="btnBackToLive" class="btn btn-ghost btn-sm" type="button">Live Env</button>
+        </div>
+
+        <div class="milestone-cards">
+          <article class="milestone-card" data-milestone="1" id="cardM1">
+            <div class="m-top">
+              <span class="m-ep mono">EPISODE #1</span>
+              <span class="m-score negative mono" id="scoreM1">-110.0</span>
+            </div>
+            <h3>Erratic / Early Crash</h3>
+            <p>Random initial weights fire thrusters unevenly, causing rapid spin &amp; crash.</p>
+            <div class="m-actions">
+              <button class="btn btn-secondary btn-sm replay-milestone" data-milestone="1" type="button">Replay #1</button>
+              <button class="btn btn-ghost btn-sm load-milestone" data-milestone="1" type="button">Use Policy</button>
+            </div>
+          </article>
+
+          <article class="milestone-card" data-milestone="500" id="cardM500">
+            <div class="m-top">
+              <span class="m-ep mono">EPISODE #500</span>
+              <span class="m-score amber mono" id="scoreM500">+49.0</span>
+            </div>
+            <h3>Attitude Stabilization</h3>
+            <p>Policy learns to stay upright and brake descent, hovering near the pad.</p>
+            <div class="m-actions">
+              <button class="btn btn-secondary btn-sm replay-milestone" data-milestone="500" type="button">Replay #500</button>
+              <button class="btn btn-ghost btn-sm load-milestone" data-milestone="500" type="button">Use Policy</button>
+            </div>
+          </article>
+
+          <article class="milestone-card" data-milestone="3000" id="cardM3000">
+            <div class="m-top">
+              <span class="m-ep mono">EPISODE #3,000</span>
+              <span class="m-score positive mono" id="scoreM3000">+225.0</span>
+            </div>
+            <h3>Smooth Precision Landing</h3>
+            <p>Converged PPO balances fuel cost &amp; approach velocity for a +100 landing.</p>
+            <div class="m-actions">
+              <button class="btn btn-secondary btn-sm replay-milestone" data-milestone="3000" type="button">Replay #3,000</button>
+              <button class="btn btn-ghost btn-sm load-milestone" data-milestone="3000" type="button">Use Policy</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Training Control & Score Progression Chart -->
+      <div class="panel chart-panel">
+        <div class="panel-header compact">
+          <div>
+            <h2>PPO Training &amp; Score Progression</h2>
+            <p class="panel-desc">Cumulative episode score across training steps (target ≥ +200 solved)</p>
+          </div>
+          <div class="train-stats mono">
+            <span id="trainStateBadge" class="pill pill-slate">IDLE</span>
+            <span>Mean(20): <strong id="trainMean20">--</strong></span>
+            <span>Steps: <strong id="trainStepsProgress">0 / 0</strong></span>
+          </div>
+        </div>
+
+        <div class="train-controls">
+          <label class="train-field">
+            <span>Timesteps</span>
+            <select id="trainTimesteps">
+              <option value="16384">16,384 (Fast)</option>
+              <option value="32768" selected>32,768 (Standard)</option>
+              <option value="65536">65,536 (Deep)</option>
+              <option value="131072">131,072 (Full)</option>
+            </select>
+          </label>
+          <label class="train-field">
+            <span>LR</span>
+            <select id="trainLr">
+              <option value="0.0005">5e-4</option>
+              <option value="0.0003" selected>3e-4</option>
+              <option value="0.0001">1e-4</option>
+            </select>
+          </label>
+          <label class="ctrl-check">
+            <input id="trainFromScratch" type="checkbox" />
+            <span>Train from scratch</span>
+          </label>
+          <div class="train-btns">
+            <button id="btnTrainStart" class="btn btn-primary btn-sm" type="button">Start Training</button>
+            <button id="btnTrainPause" class="btn btn-secondary btn-sm" type="button" disabled>Pause</button>
+            <button id="btnTrainStop" class="btn btn-danger btn-sm" type="button" disabled>Stop</button>
+          </div>
+        </div>
+
+        <div class="train-progress-track">
+          <div id="trainProgressBar" class="train-progress-fill" style="width:0%"></div>
+        </div>
+
+        <div class="chart-wrap">
+          <canvas id="scoreChartCanvas" width="760" height="190"></canvas>
+          <div id="chartTooltip" class="chart-tooltip hidden mono"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Quick-Start & Export Modal -->
+  <div id="quickStartModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="qsTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="qsTitle">Quick-Start &amp; Python RL Setup</h2>
+          <p class="panel-desc">Run Lunar Lander PPO locally with Farama Gymnasium &amp; Stable-Baselines3</p>
+        </div>
+        <button id="btnCloseModal" class="btn btn-ghost btn-sm" type="button" aria-label="Close modal">Close</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="code-block-header">
+          <span>Minimal Python Training Snippet</span>
+          <button id="btnCopyPython" class="btn btn-outline-cyan btn-sm" type="button">Copy Code</button>
+        </div>
+        <pre id="pythonSnippet" class="code-block mono">import gymnasium as gym
+from stable_baselines3 import PPO
+
+# 1. Create Box2D physics environment
+env = gym.make("LunarLander-v3")
+
+# 2. Initialize autonomous PPO policy (no hardcoded flight rules)
+model = PPO("MlpPolicy", env, learning_rate=3e-4, gamma=0.999, verbose=1)
+
+# 3. Train &amp; save policy checkpoint
+model.learn(total_timesteps=200_000)
+model.save("models/lunar_ppo_lander")</pre>
+
+        <div class="code-block-header">
+          <span>Local Studio Setup &amp; Launch Summary</span>
+          <button id="btnCopySetup" class="btn btn-secondary btn-sm" type="button">Copy Summary</button>
+        </div>
+        <pre id="setupSnippet" class="code-block mono"># Install dependencies inside virtual environment
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Launch Lunar Lander RL AI Studio
+.\.venv\Scripts\python.exe -m uvicorn backend.server:app --host 127.0.0.1 --port 8000
+
+# Optional: Regenerate #1, #500, #3,000 baseline milestones
+.\.venv\Scripts\python.exe -m backend.rl_engine --bootstrap</pre>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
