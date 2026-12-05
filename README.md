@@ -60,3 +60,59 @@ The control policy is trained using **Proximal Policy Optimization (`PPO`)** via
 │  Render (Python 3.12.8) │      │  HTML5 Canvas + JS HUD   │      │  State, Actions, Rewards │
 │  Public HTTPS URL       │      │  Milestone Replay Controls │      │  & Cumulative Score Curve│
 └─────────────────────────┘      └──────────────────────────┘      └──────────────────────────┘
+```
+
+1. **Simulation & Policy Execution (`backend/rl_engine.py`):** Initializes `LunarLander-v3` in headless mode, loads trained `PPO` checkpoints from `models/`, steps through environment physics, and extracts per-frame telemetry and decomposed reward signals.
+2. **Milestone Artifact Persistence (`models/` & `runs/`):** Stores serialized `PPO` policy checkpoints alongside pre-generated JSON rollout trajectories (`milestone_1.json`, `milestone_500.json`, `milestone_3000.json`, and `training_history.json`) for instant playback without GPU overhead.
+3. **API & Static Asset Serving (`backend/server.py`):** Exposes FastAPI endpoints to fetch milestone rollouts, run live policy steps, and serve the frontend application over HTTP.
+4. **Interactive Studio UI (`frontend/`):** Renders the lander physics canvas, thruster plumes, live state gauges, reward-shaping breakdown bars, and episode score chart in a dark-slate mission-control interface.
+5. **Cloud Hosting (`Render`):** Deployed continuously from `main` using Python `3.12.8` (`.python-version`) and Uvicorn (`uvicorn backend.server:app --host 0.0.0.0 --port $PORT`) so anyone can test the model directly online.
+
+---
+
+## 📁 Repository Structure
+
+```text
+lunar-lander-rl-studio/
+├── backend/
+│   ├── __init__.py
+│   ├── rl_engine.py          # Gymnasium LunarLander-v3 wrapper, PPO inference & reward decomposition
+│   └── server.py             # FastAPI backend serving API routes and frontend assets
+├── frontend/
+│   ├── index.html            # Mission-control studio layout
+│   ├── styles.css            # Dark-slate telemetry UI styling
+│   └── app.js                # Canvas renderer, playback engine & live score/reward charts
+├── models/                   # Saved Stable-Baselines3 PPO milestone checkpoints
+├── runs/                     # Pre-generated rollout trajectories (#1, #500, #3,000) & training curve
+├── .python-version           # Pins Python 3.12.8 for cloud wheel compatibility
+├── requirements.txt          # Python dependencies (Gymnasium Box2D, SB3, FastAPI, Uvicorn)
+└── README.md                 # Project documentation
+```
+
+---
+
+## 🛠️ Tech Stack
+
+- **Reinforcement Learning & Physics:** Python 3.12, Gymnasium (`LunarLander-v3`, Box2D), Stable-Baselines3 (`PPO`), NumPy
+- **Backend & API:** FastAPI, Uvicorn, Jinja2
+- **Frontend:** Vanilla JavaScript (ES6+), HTML5 Canvas, CSS3
+- **Deployment:** GitHub + Render Cloud Web Service
+
+---
+
+## 💻 Optional Local Setup
+
+No local installation is needed—use the [live hosted studio](https://lunar-lander-rl-studio.onrender.com) directly in your browser. If you ever wish to run or extend it locally:
+
+```bash
+git clone [https://github.com/jaiprajapati059-sketch/lunar-lander-rl-studio.git](https://github.com/jaiprajapati059-sketch/lunar-lander-rl-studio.git)
+cd lunar-lander-rl-studio
+python -m venv .venv
+# Windows: .\.venv\Scripts\activate  |  Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn backend.server:app --host 127.0.0.1 --port 8000
+```
+
+---
+
+Built by **[Jai Prajapati](https://github.com/jaiprajapati059-sketch)**
