@@ -15,14 +15,24 @@ An interactive, browser-based **Reinforcement Learning Observatory & Control Stu
 
 ---
 
+## 📸 Studio Preview
+
+### Live Simulation Viewport & Telemetry HUD
+![Lunar Lander RL AI Studio Viewport](https://raw.githubusercontent.com/jaiprajapati059-sketch/lunar-lander-rl-studio/main/studio-viewport.png.png)
+
+### Convergence Milestones (`#1` → `#500` → `#3,000`) & PPO Score Progression
+![Convergence Milestones and PPO Training Progression](https://raw.githubusercontent.com/jaiprajapati059-sketch/lunar-lander-rl-studio/main/studio-milestones.png.png)
+
+---
+
 ## ✨ Key Features
 
 - **Live Physics Viewport & Telemetry HUD:** Real-time visualization of the lunar module's descent, thruster firings (`No-op`, `Left`, `Main`, `Right`), velocity vectors, tilt angle, and landing pad alignment.
 - **Reward Shaping Visualizer:** Frame-by-frame breakdown of dense shaping signals (`+ closer`, `+ slowing down`, `+ upright`, `+ leg contact`), fuel penalties (`- fuel`), and terminal landing rewards (`+100` safe landing / `-100` crash) alongside the cumulative episode `SCORE`.
-- **Milestone Progression (`#1` → `#500` → `#3,000`):** Compare an untrained baseline and saved training checkpoints side by side:
-  - **Episode `#1`:** Uncoordinated thruster bursts and early erratic crash.
-  - **Episode `#500`:** Intermediate attitude stabilization and partial descent control.
-  - **Episode `#3,000`:** Converged `MlpPolicy` agent executing smooth, fuel-efficient precision landings.
+- **Milestone Progression (`#1` → `#500` → `#3,000`):** Compare saved training checkpoints side by side:
+  - **Episode `#1` (`-107.1`):** Erratic early crash from uncoordinated random initial weights.
+  - **Episode `#500` (`+21.0`):** Attitude stabilization and descent braking near the pad.
+  - **Episode `#3,000` (`+240.8`):** Converged `MlpPolicy` agent executing smooth, fuel-efficient precision landings (`≥ +200` solved threshold).
 - **Interactive Stepping & Policy Inspection:** Inspect the 8-dimensional continuous state vector, discrete action probabilities, and cumulative reward curves directly in the browser.
 
 ---
@@ -86,6 +96,8 @@ lunar-lander-rl-studio/
 ├── runs/                     # Pre-generated rollout trajectories (#1, #500, #3,000) & training curve
 ├── .python-version           # Pins Python 3.12.8 for cloud wheel compatibility
 ├── requirements.txt          # Python dependencies (Gymnasium Box2D, SB3, FastAPI, Uvicorn)
+├── studio-viewport.png       # Live simulation canvas & telemetry HUD preview
+├── studio-milestones.png     # Convergence milestones & PPO training score progression preview
 └── README.md                 # Project documentation
 ```
 
